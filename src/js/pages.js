@@ -177,6 +177,18 @@ export function createPages() {
                             <div class="services__brand-slide swiper-slide">
                                 <a href="#!"><img class="services__brand-image" src="${appleIcon}" alt="Логотип Apple"></a>
                             </div>
+                            <div class="services__brand-slide swiper-slide">
+                                <a href="#!"><img class="services__brand-image" src="${viewsonicIcon}" alt="Логотип ViewSonic"></a>
+                            </div>
+                            <div class="services__brand-slide swiper-slide">
+                                <a href="#!"><img class="services__brand-image" src="${boschIcon}" alt="Логотип Bosch"></a>
+                            </div>
+                            <div class="services__brand-slide swiper-slide">
+                                <a href="#!"><img class="services__brand-image" src="${hpIcon}" alt="Логотип HP"></a>
+                            </div>
+                            <div class="services__brand-slide swiper-slide">
+                                <a href="#!"><img class="services__brand-image" src="${acerIcon}" alt="Логотип Acer"></a>
+                            </div>
                             <div class="services__brand-slide swiper-slide ">
                                 <a href="#!"><img class="services__brand-image" src="${appleIcon}" alt="Логотип Apple"></a>
                             </div>

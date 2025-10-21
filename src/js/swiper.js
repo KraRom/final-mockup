@@ -292,5 +292,30 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 
+    const readMoreLink = document.querySelector(".services__readmore");
+    const secondParagraph = document.querySelector(".services__desc-text_second");
+
+    if (readMoreLink && secondParagraph) {
+        readMoreLink.addEventListener("click", (e) => {
+            e.preventDefault();
+
+            // Тогглим видимость абзаца
+            secondParagraph.classList.toggle("services__desc-text_second--visible");
+
+            // Тогглим активный класс для вращения SVG
+            readMoreLink.classList.toggle("services__readmore--active");
+
+            // Меняем текст
+            const text = secondParagraph.classList.contains("services__desc-text_second--visible")
+                ? "Скрыть"
+                : "Читать далее";
+
+            readMoreLink.querySelector("span")
+                ? (readMoreLink.querySelector("span").textContent = text)
+                : (readMoreLink.innerHTML = `<img src="./assets/images/icon.svg" alt="" class="services__readmore-icon"><span>${text}</span>`);
+        });
+    }
+
+
 
 });
